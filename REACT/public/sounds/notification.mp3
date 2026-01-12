@@ -1,0 +1,3 @@
+# Este archivo representa un sonido de notificación
+# En un proyecto real, aquí iría un archivo de audio MP3
+# Para propósitos de demostración, usaremos el Web Audio API para generar un sonido
